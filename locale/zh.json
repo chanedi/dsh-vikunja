@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "个人待办",
+    "description": "本地 Vikunja 风格工作台：单一任务集合的列表、甘特、表格、看板四种视图，含标签、回收站与外部 REST/JSON 单向拉取同步。无需服务端，数据保存在本机浏览器中。",
+    "detail": "docs/DETAIL.md"
+  }
+}

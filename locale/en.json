@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Personal Todos",
+    "description": "A local Vikunja-style workbench: List, Gantt, Table and Kanban views over one task collection, with labels, trash and pull-only external REST/JSON sync. No server, data stays in this browser.",
+    "detail": "docs/DETAIL.md"
+  }
+}
